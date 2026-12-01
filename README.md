@@ -16,7 +16,7 @@ A native, lightweight GUI application manager built specifically for Linux Mint 
 
 ### Install via precompiled `.deb` (Recommended)
 
-1. Go to the [Releases](https://github.com/adithyadewneth2-rgb/appimage-system-manager-For-LINUX/releases) page.
+1. Go to the [Releases]([https://github.com/adithyadewneth2-rgb/appimage-system-manager-For-LINUX/releases](https://github.com/Adithya-dewneth/appimage-system-manager-For-LINUX/releases/)) page.
 2. Download the latest `appimage-manager-deb.deb` file.
 3. Install it and automatically resolve dependencies by running this command in your terminal:
    ```bash
